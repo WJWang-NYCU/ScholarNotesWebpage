@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-Hant" data-lang="zh" data-page="support">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ScholarNotes — Support</title>
+  <meta name="description" content="ScholarNotes support (ZH/EN toggle)." />
+  <meta property="og:title" content="ScholarNotes — Support" />
+  <meta property="og:description" content="ScholarNotes support (ZH/EN toggle)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo.png" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到主要內容</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="ScholarNotes Home">
+        <img class="brand__logo" src="assets/logo.png" alt="ScholarNotes logo" />
+        <span class="brand__name">ScholarNotes</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html" data-i18n="nav.home">首頁</a>
+        <a href="support.html" data-i18n="nav.support">支援</a>
+        <a href="privacy.html" data-i18n="nav.privacy">隱私權</a>
+      </nav>
+
+      <div class="nav__cta">
+        <button class="btn btn--ghost btn--lang" id="langToggle" type="button" aria-label="Toggle language">EN</button>
+      </div>
+
+      <button class="nav__burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__drawer" id="drawer" aria-hidden="true">
+      <a href="index.html" data-i18n="nav.home">首頁</a>
+      <a href="support.html" data-i18n="nav.support">支援</a>
+      <a href="privacy.html" data-i18n="nav.privacy">隱私權</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="page-badge">ScholarNotes</div>
+
+        <div class="prose">
+          <!-- 中文 -->
+          <div class="lang lang-zh">
+            <h1>支援與聯絡</h1>
+            <p>
+              需要協助、回報問題、或想提功能建議，都可以直接寄信給：
+              <a href="mailto:wjwang@stat.nycu.edu.tw">wjwang@stat.nycu.edu.tw</a>
+            </p>
+
+            <h2>常見問題（FAQ）</h2>
+            <h3>1) 我怎麼快速開始？</h3>
+            <ul>
+              <li>先建立一個 <strong>Paper</strong>（一篇論文一個）。</li>
+              <li>閱讀時隨手新增 <strong>Cards</strong>：Key point / Quote / Idea / Next step。</li>
+              <li>用 <strong>Tags</strong> 串方法、資料、研究問題，之後搜尋會超快。</li>
+            </ul>
+
+            <h3>2) 搜尋找不到我的卡片？</h3>
+            <ul>
+              <li>確認關鍵字是否在 Card 內容或 Tags 中。</li>
+              <li>試試更短的字、或改用英文/縮寫。</li>
+              <li>若你有多裝置（或同步功能），確認資料是否已同步完成。</li>
+            </ul>
+
+            <h3>3) 我想匯出或備份</h3>
+            <p>
+              不同版本可能支援不同匯出方式。若你需要特定格式（例如 Markdown/CSV/PDF），
+              請來信說明你的使用情境與目標格式，我們會評估支援方式。
+            </p>
+
+            <h2>回報問題（Bug Report）</h2>
+            <p>為了讓我們更快定位問題，請在信中附上：</p>
+            <ul>
+              <li>你遇到的行為與你期待的行為（越具體越好）</li>
+              <li>重現步驟（Step 1, 2, 3…）</li>
+              <li>裝置型號、iOS 版本、ScholarNotes 版本（若可取得）</li>
+              <li>截圖或短影片（若方便）</li>
+            </ul>
+
+            <h2>功能建議（Feature Request）</h2>
+            <p>請描述：</p>
+            <ul>
+              <li>你想解決的痛點（用一句話也行）</li>
+              <li>你理想的操作流程</li>
+              <li>你是否需要跨裝置/同步/匯出等搭配</li>
+            </ul>
+
+            <h2>聯絡方式</h2>
+            <p>
+              Email：<a href="mailto:wjwang@stat.nycu.edu.tw">wjwang@stat.nycu.edu.tw</a>
+            </p>
+          </div>
+
+          <!-- English -->
+          <div class="lang lang-en">
+            <h1>Support & Contact</h1>
+            <p>
+              Need help, found a bug, or have a feature request? Email:
+              <a href="mailto:wjwang@stat.nycu.edu.tw">wjwang@stat.nycu.edu.tw</a>
+            </p>
+
+            <h2>Quick FAQ</h2>
+            <h3>1) How do I get started?</h3>
+            <ul>
+              <li>Create a <strong>Paper</strong> (one per article).</li>
+              <li>Add <strong>Cards</strong> while reading: key point / quote / idea / next step.</li>
+              <li>Use <strong>Tags</strong> to connect methods, datasets, and questions for fast recall later.</li>
+            </ul>
+
+            <h3>2) Search can’t find my card</h3>
+            <ul>
+              <li>Check if the keyword appears in Card text or Tags.</li>
+              <li>Try shorter terms, abbreviations, or alternate phrasing.</li>
+              <li>If you use multiple devices (or sync), confirm data has finished syncing.</li>
+            </ul>
+
+            <h3>3) Export / backup</h3>
+            <p>
+              Export options may vary by version. If you need a specific format (Markdown/CSV/PDF),
+              email us with your use case and target format, and we’ll evaluate support options.
+            </p>
+
+            <h2>Bug reports</h2>
+            <p>To help us reproduce the issue, please include:</p>
+            <ul>
+              <li>What happened vs. what you expected</li>
+              <li>Steps to reproduce (Step 1, 2, 3…)</li>
+              <li>Device model, iOS version, ScholarNotes version (if available)</li>
+              <li>Screenshots or a short screen recording (if possible)</li>
+            </ul>
+
+            <h2>Feature requests</h2>
+            <p>Please describe:</p>
+            <ul>
+              <li>The problem you want to solve</li>
+              <li>Your ideal workflow</li>
+              <li>Whether you need cross-device sync/export integration</li>
+            </ul>
+
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:wjwang@stat.nycu.edu.tw">wjwang@stat.nycu.edu.tw</a></p>
+          </div>
+        </div>
+
+        <footer class="footer" style="margin-top:28px;">
+          <div class="footer__left">
+            <div class="footer__brand">
+              <img src="assets/logo.png" alt="ScholarNotes logo" />
+              <div>
+                <div class="footer__name">ScholarNotes</div>
+                <div class="footer__tag" data-i18n="footer.tag">Paper × Card research notes</div>
+              </div>
+            </div>
+            <p class="footer__small">© <span id="year"></span> <span data-i18n="footer.rights">All rights reserved.</span></p>
+          </div>
+
+          <div class="footer__right">
+            <a href="privacy.html" class="footer__link" data-i18n="footer.privacy">Privacy</a>
+            <a href="support.html" class="footer__link" data-i18n="footer.support">Support</a>
+            <button class="footer__link btn-link" id="copyEmail" type="button"
+              data-email="wjwang@stat.nycu.edu.tw" data-i18n="footer.copyEmail">
+              Copy email
+            </button>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

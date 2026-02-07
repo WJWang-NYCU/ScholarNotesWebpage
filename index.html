@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="zh-Hant" data-lang="zh" data-page="home">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>ScholarNotes — Paper × Card research notes</title>
+  <meta name="description" content="ScholarNotes 是以 Paper × Card 為核心的研究筆記 app：一篇論文一個 Paper、重點用 Cards 記下來，搭配標籤與強力搜尋，寫作與文獻回顧更快更順。" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="ScholarNotes — Paper × Card research notes" />
+  <meta property="og:description" content="Turn your papers into Paper × Card notes—capture key points, quotes, ideas, and next steps in one place." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo.png" />
+
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到主要內容</a>
+
+  <!-- Top Nav -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="ScholarNotes 回到頂部">
+        <img class="brand__logo" src="assets/logo.png" alt="ScholarNotes logo" />
+        <span class="brand__name">ScholarNotes</span>
+      </a>
+
+      <nav class="nav__links" aria-label="主選單">
+        <a href="#features" data-i18n="nav.features">特色</a>
+        <a href="#paper-card" data-i18n="nav.paperCard">Paper × Card</a>
+        <a href="#workflow" data-i18n="nav.workflow">流程</a>
+        <a href="#use-cases" data-i18n="nav.useCases">使用情境</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="nav__cta">
+        <button class="btn btn--ghost btn--lang" id="langToggle" type="button" aria-label="切換語言">
+          EN
+        </button>
+        <a class="btn btn--primary" href="#get" data-i18n="nav.get">Get the App</a>
+      </div>
+
+      <button class="nav__burger" id="burger" type="button" aria-label="開啟選單" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__drawer" id="drawer" aria-hidden="true">
+      <a href="#features" data-i18n="nav.features">特色</a>
+      <a href="#paper-card" data-i18n="nav.paperCard">Paper × Card</a>
+      <a href="#workflow" data-i18n="nav.workflow">流程</a>
+      <a href="#use-cases" data-i18n="nav.useCases">使用情境</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a class="btn btn--primary" href="#get" data-i18n="nav.get">Get the App</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="badge" data-i18n="hero.badge">Paper × Card research notes</div>
+
+          <h1>
+            <span data-i18n="hero.h1a">把論文變成</span><br/>
+            <span class="accent" data-i18n="hero.h1b">Paper × Card 筆記</span>
+          </h1>
+
+          <p class="lead" data-i18n="hero.lead">
+            一篇論文一個 Paper。重點、引用、想法、下一步，用 Cards 隨手記下來。
+            標籤整理、強力搜尋，寫作與文獻回顧時能秒找回你需要的那張卡。
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#get" data-i18n="hero.ctaPrimary">下載 / 試用</a>
+            <a class="btn btn--secondary" href="#paper-card" data-i18n="hero.ctaSecondary">看看怎麼用</a>
+          </div>
+
+          <div class="hero__mini">
+            <div class="mini-stat">
+              <div class="mini-stat__k" data-i18n="hero.stat1k">One Paper</div>
+              <div class="mini-stat__v" data-i18n="hero.stat1v">per article</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat__k" data-i18n="hero.stat2k">Cards</div>
+              <div class="mini-stat__v" data-i18n="hero.stat2v">quotes / ideas / next steps</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat__k" data-i18n="hero.stat3k">Search</div>
+              <div class="mini-stat__v" data-i18n="hero.stat3v">fast recall</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual -->
+        <div class="hero__visual" aria-label="ScholarNotes 風格示意圖">
+          <div class="visual-card">
+            <div class="visual-top">
+              <img src="assets/logo.png" class="visual-icon" alt="ScholarNotes icon" />
+              <div class="visual-title">
+                <div class="visual-app">ScholarNotes</div>
+                <div class="visual-sub" data-i18n="visual.sub">Capture while reading · Recall during writing</div>
+              </div>
+            </div>
+
+            <div class="sticky-grid" role="presentation">
+              <div class="sticky sticky--yellow tilt--1" data-i18n="visual.s1">Idea</div>
+              <div class="sticky sticky--green tilt--2" data-i18n="visual.s2">Method</div>
+              <div class="sticky sticky--pink tilt--3" data-i18n="visual.s3">Quote</div>
+              <div class="sticky sticky--blue tilt--4" data-i18n="visual.s4">Next step</div>
+            </div>
+
+            <div class="paper-mock">
+              <div class="paper-mock__line"></div>
+              <div class="paper-mock__line"></div>
+              <div class="paper-mock__line"></div>
+              <div class="paper-mock__line short"></div>
+            </div>
+
+            <div class="chips">
+              <span class="chip">#causal</span>
+              <span class="chip">#survival</span>
+              <span class="chip">#review</span>
+              <span class="chip">#method</span>
+            </div>
+          </div>
+
+          <div class="glow glow--1"></div>
+          <div class="glow glow--2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="h2" data-i18n="features.h2">你需要的不是更多筆記，而是更快的回憶</h2>
+        <p class="sub" data-i18n="features.sub">
+          ScholarNotes 讓你在閱讀時就把「可用的」資訊整理好：寫作、回顧、開會時立刻叫得出來。
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <h3 data-i18n="features.c1t">Paper × Card 結構</h3>
+            <p data-i18n="features.c1d">每篇文章是一個 Paper；每個重點是一張 Card，天然適合寫作時抽取、重組。</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="features.c2t">隨手捕捉靈感</h3>
+            <p data-i18n="features.c2d">讀到一半想到什麼就開卡記下來：一句話也可以。之後找得到比寫得漂亮更重要。</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="features.c3t">Tags 讓主題成形</h3>
+            <p data-i18n="features.c3d">用標籤把方法、資料、研究問題串起來。做 literature review 時會越用越順。</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="features.c4t">強力搜尋</h3>
+            <p data-i18n="features.c4d">寫作或改稿時，快速找到「那句引用」「那個想法」「那個 next step」。</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="features.c5t">引用 / 摘要 / 下一步同一處</h3>
+            <p data-i18n="features.c5d">不是把 PDF 變成堆疊，而是把你要用的內容變成可行動的清單。</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="features.c6t">乾淨、專注的介面</h3>
+            <p data-i18n="features.c6d">同色系、低干擾，讓你把注意力留給閱讀與思考。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paper x Card -->
+    <section class="section section--alt" id="paper-card">
+      <div class="container split">
+        <div>
+          <h2 class="h2" data-i18n="pc.h2">Paper × Card 是什麼？</h2>
+          <p class="sub" data-i18n="pc.sub">
+            你不需要把每篇論文「整份」記下來；你只需要把它的可用元素變成卡片。
+          </p>
+
+          <div class="diagram">
+            <div class="diagram__paper">
+              <div class="diagram__label">Paper</div>
+              <div class="diagram__meta" data-i18n="pc.paperMeta">
+                Title · Authors · Venue · Year<br/>Your summary / context
+              </div>
+            </div>
+
+            <div class="diagram__arrow" aria-hidden="true">→</div>
+
+            <div class="diagram__cards">
+              <div class="sticky sticky--yellow tilt--1" data-i18n="pc.s1">Key point</div>
+              <div class="sticky sticky--pink tilt--2" data-i18n="pc.s2">Quote</div>
+              <div class="sticky sticky--green tilt--3" data-i18n="pc.s3">Method</div>
+              <div class="sticky sticky--blue tilt--4" data-i18n="pc.s4">Next step</div>
+            </div>
+          </div>
+
+          <ul class="check">
+            <li data-i18n="pc.li1">閱讀時：把重點切成卡片，資訊更「可用」。</li>
+            <li data-i18n="pc.li2">寫作時：用搜尋把卡片拉回來，直接組成段落。</li>
+            <li data-i18n="pc.li3">回顧時：每張卡都有上下文（屬於哪篇 Paper）。</li>
+          </ul>
+        </div>
+
+        <div class="mock-screens">
+          <div class="screen">
+            <div class="screen__top">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="screen__title">Paper</span>
+            </div>
+            <div class="screen__body">
+              <div class="line w80"></div>
+              <div class="line w60"></div>
+              <div class="line w90"></div>
+              <div class="pill-row">
+                <span class="pill" data-i18n="pc.pill1">Summary</span>
+                <span class="pill" data-i18n="pc.pill2">Context</span>
+                <span class="pill" data-i18n="pc.pill3">Tags</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="screen">
+            <div class="screen__top">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="screen__title">Cards</span>
+            </div>
+            <div class="screen__body">
+              <div class="sticky sticky--yellow" data-i18n="pc.demo1">Idea: …</div>
+              <div class="sticky sticky--pink" data-i18n="pc.demo2">Quote: …</div>
+              <div class="sticky sticky--green" data-i18n="pc.demo3">Method: …</div>
+              <div class="sticky sticky--blue" data-i18n="pc.demo4">Next: …</div>
+            </div>
+          </div>
+
+          <p class="hint" data-i18n="pc.hint">※ 這裡是示意。你可以把 assets/screenshot-1.png 換成實際截圖。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <h2 class="h2" data-i18n="wf.h2">最順手的流程：讀的當下就完成「可回憶」的筆記</h2>
+        <div class="steps">
+          <div class="step">
+            <div class="step__n">1</div>
+            <div class="step__t" data-i18n="wf.s1t">建立 Paper</div>
+            <div class="step__d" data-i18n="wf.s1d">每篇文章一個入口：標題、來源、你自己的摘要。</div>
+          </div>
+          <div class="step">
+            <div class="step__n">2</div>
+            <div class="step__t" data-i18n="wf.s2t">隨手加 Cards</div>
+            <div class="step__d" data-i18n="wf.s2d">重點 / 引用 / 想法 / 下一步，看到就記。</div>
+          </div>
+          <div class="step">
+            <div class="step__n">3</div>
+            <div class="step__t" data-i18n="wf.s3t">用 Tags 串主題</div>
+            <div class="step__d" data-i18n="wf.s3d">方法、資料、研究問題，一眼看出你在累積什麼。</div>
+          </div>
+          <div class="step">
+            <div class="step__n">4</div>
+            <div class="step__t" data-i18n="wf.s4t">寫作時用搜尋找回</div>
+            <div class="step__d" data-i18n="wf.s4d">把卡片拉回來就能寫：不用再重翻 PDF。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use cases -->
+    <section class="section section--alt" id="use-cases">
+      <div class="container">
+        <h2 class="h2" data-i18n="uc.h2">適合誰？</h2>
+        <div class="use">
+          <div class="use__item">
+            <h3 data-i18n="uc.u1t">研究與文獻回顧</h3>
+            <p data-i18n="uc.u1d">把閱讀變成可搜尋的資產：review、改稿、寫 related work 都更快。</p>
+          </div>
+          <div class="use__item">
+            <h3 data-i18n="uc.u2t">寫作與改稿</h3>
+            <p data-i18n="uc.u2d">需要引用、方法比較、或一句精準的描述時，直接搜尋卡片。</p>
+          </div>
+          <div class="use__item">
+            <h3 data-i18n="uc.u3t">課程與教學</h3>
+            <p data-i18n="uc.u3d">備課時把概念拆成卡；期末回顧一整學期材料也不怕。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get / QR -->
+    <section class="section" id="get">
+      <div class="container cta">
+        <div class="cta__left">
+          <h2 class="h2" data-i18n="get.h2">Ready to try ScholarNotes?</h2>
+          <p class="sub" data-i18n="get.sub">
+            用 Paper × Card 建立你的研究記憶庫：讀的當下捕捉，寫的時候立刻找回。
+          </p>
+
+          <div class="cta__buttons">
+            <a class="btn btn--primary" href="#" data-i18n="get.store">App Store（待填）</a>
+            <a class="btn btn--secondary" href="#" data-i18n="get.testflight">TestFlight（待填）</a>
+          </div>
+
+          <div class="cta__note">
+            <span class="dot-badge"></span>
+            <span data-i18n="get.note">小提醒：把 QR code 圖檔放進 assets/qr.png，再把右邊方框換成圖片即可。</span>
+          </div>
+        </div>
+
+        <div class="cta__right">
+          <div class="qr-box" aria-label="QR code 預留區（正方形）">
+            <div class="qr-box__inner">
+              <div class="qr-box__title" data-i18n="get.qrTitle">QR Code</div>
+              <div class="qr-box__desc" data-i18n="get.qrDesc">（預留正方形區域）</div>
+            </div>
+          </div>
+          <div class="cta__mini-sticky">
+            <div class="sticky sticky--yellow tilt--2" data-i18n="get.q1">Scan</div>
+            <div class="sticky sticky--green tilt--3" data-i18n="get.q2">Install</div>
+            <div class="sticky sticky--pink tilt--1" data-i18n="get.q3">Start</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <h2 class="h2" data-i18n="faq.h2">FAQ</h2>
+
+        <div class="faq">
+          <details class="faq__item">
+            <summary data-i18n="faq.q1">ScholarNotes 跟一般筆記 app 有什麼差？</summary>
+            <p data-i18n="faq.a1">
+              主要差在結構：一篇論文＝一個 Paper；所有可用資訊拆成 Cards。你不是「記錄」，而是在建立可搜尋、可重組的寫作素材庫。
+            </p>
+          </details>
+
+          <details class="faq__item">
+            <summary data-i18n="faq.q2">我只想快速記一句話也可以嗎？</summary>
+            <p data-i18n="faq.a2">可以。Cards 的目的就是降低「開始記」的門檻，讓你先抓住靈感，之後再補內容也行。</p>
+          </details>
+
+          <details class="faq__item">
+            <summary data-i18n="faq.q3">標籤跟搜尋怎麼搭配？</summary>
+            <p data-i18n="faq.a3">標籤負責「主題/方法」的長期整理；搜尋負責「寫作當下」快速找回特定句子或卡片。</p>
+          </details>
+        </div>
+
+        <footer class="footer">
+          <div class="footer__left">
+            <div class="footer__brand">
+              <img src="assets/logo.png" alt="ScholarNotes logo" />
+              <div>
+                <div class="footer__name">ScholarNotes</div>
+                <div class="footer__tag" data-i18n="footer.tag">Paper × Card research notes</div>
+              </div>
+            </div>
+            <p class="footer__small">
+              © <span id="year"></span> <span data-i18n="footer.rights">All rights reserved.</span>
+            </p>
+          </div>
+
+          <div class="footer__right">
+            <a href="privacy.html" class="footer__link" data-i18n="footer.privacy">Privacy</a>
+            <a href="support.html" class="footer__link" data-i18n="footer.support">Support</a>
+            <button class="footer__link btn-link" id="copyEmail" type="button"
+                data-email="wjwang@stat.nycu.edu.tw" data-i18n="footer.copyEmail">
+                Copy email
+            </button>
+            </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
